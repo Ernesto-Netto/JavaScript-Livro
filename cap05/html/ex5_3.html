@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 5.3</title>
+</head>
+<body>
+    <script>
+        let num; //declaração da variável num
+        do {
+            num = Number(prompt("Digite um número:")); //solicita ao usuário que digite um número
+            if(num == 0 || isNaN(num)) { //verifica se o número é zero ou não é um número
+                alert("Digite um número válido!"); //exibe uma mensagem de alerta
+            }
+        } while(num == 0 || isNaN(num));
+        let pares = `Pares entre 1 e ${num}: `; //declaração da variável pares com uma string inicial
+        for(let i = 2; i <= num; i = i + 2) { //loop de
+            pares = pares + i + ", "; //adiciona o número par à string pares
+        }
+        alert(pares);
+    </script>
+
+</body>
+</html>
